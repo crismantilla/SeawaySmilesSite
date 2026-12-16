@@ -8,7 +8,7 @@ import seaTurtleBeach from "../assets/seaturtle_beach.png"
 import patient from "../assets/people/patient.png"
 import childPatient from "../assets/people/child.png"
 import seaTurtleLogo from "../assets/icons/seaturtle_icon.png"
-import { slide1Paragraph } from "../constants/Carousel.tsx"
+import { slide1Paragraph } from "../constants/CarouselConstants.tsx"
 
 
 const carouselSlideCount = 3
