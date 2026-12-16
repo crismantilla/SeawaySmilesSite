@@ -46,49 +46,29 @@
 .slide1-text-container::before {
   position: absolute;
   z-index: 0;
-  inset: -2.5rem;
+  inset: -1.5rem;
   border: 1px solid rgba(84, 186, 196, 0.95);
   border-radius: calc(3.25rem + 1rem);
-  background:
-    radial-gradient(
-      ellipse at center,
-      rgba(208, 183, 59, 0.38) 0%,
-      rgba(208, 183, 59, 0.16) 38%,
-      transparent 65%
-    ),
-    radial-gradient(
-      ellipse at center,
-      rgba(63, 184, 192, 0.3) 0%,
-      rgba(63, 184, 192, 0.12) 42%,
-      transparent 75%
-    ),
-    linear-gradient(
-      135deg,
-      rgba(23, 100, 178, 0.72) 0%,
-      rgba(31, 145, 190, 0.66) 52%,
-      rgba(52, 181, 169, 0.72) 100%
+  background-image: url("../../assets/blurred_seaturle.png");
+  background-position: 8.91% 4.90%;
+  background-size: 481.44% 226.54%;
+  background-repeat: no-repeat;
+  background-origin: border-box;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    #000 15%
   );
-  -webkit-backdrop-filter: blur(10px) saturate(170%);
-  backdrop-filter: blur(10px) saturate(170%);
+  mask-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.4) 0%,
+    #000 15%
+  );
+
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.55),
     inset 0 -1px 0 rgba(84, 186, 196, 0.52),
     0 12px 32px rgba(14, 89, 98, 0.32);
-  content: "";
-  pointer-events: none;
-}
-
-.slide1-text-container::after {
-  position: absolute;
-  z-index: 0;
-  inset: -2.5rem;
-  border-radius: calc(3.25rem + 1rem);
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.16),
-    transparent 55%,
-    rgba(84, 186, 196, 0.14)
-  );
   content: "";
   pointer-events: none;
 }
