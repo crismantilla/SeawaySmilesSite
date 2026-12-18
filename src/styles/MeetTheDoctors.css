@@ -23,13 +23,18 @@
     font-display: swap;
 }
 
-
+.meet-div {
+    display:grid;
+}
 .meet-background {
-    position:absolute;
     z-index:-10;
     width: 100%;
+    grid-area: 1/1;
 }
 
+.container {
+    grid-area: 1/1;
+}
 .meet-heading {
  font-family: "Poppins";
  font-weight: bold;
