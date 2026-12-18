@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import Navbar from "./components/Navbar"
 import Carousel from "./components/Carousel";
 import Services from "./components/Services";
+import MeetTheDoctors from "./components/MeetTheDoctors";
+import Insurance from "./components/Insurance";
 
 export default function App() {
   const [activeSectionid, setActiveSectionId] = useState<string>("");
@@ -21,7 +23,7 @@ export default function App() {
         });
       },
       // Triggers when a section enters the top 30% of the screen
-      { rootMargin: "0px 0px -70% 0px" }
+      { rootMargin: "0px 0px -90% 0px" }
     );
     sections.forEach((element) => observer.observe(element));
     return () => observer.disconnect();
@@ -32,6 +34,8 @@ export default function App() {
       <Navbar activeSectionId={activeSectionid}/>
       <Carousel />
       <Services />
+      <MeetTheDoctors />
+      <Insurance />
     </div>
   )
 }

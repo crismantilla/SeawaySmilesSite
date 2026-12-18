@@ -31,6 +31,8 @@
   font-size: 75px;
   line-height: 1.05;
   text-align: center;
+  margin: 0;
+  margin-top: 40px;
 }
 
 .services-header-accent {

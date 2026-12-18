@@ -1,0 +1,80 @@
+/* Convert ttf files into woff2 */
+@font-face {
+    font-family: "Poppins";
+    src: url("../../assets/fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../../assets/fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+    font-family: "MyriadPro";
+    src: url("../../assets/fonts/MyriadPro-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+.meet-background {
+    position:absolute;
+    z-index:-10;
+    width: 100%;
+}
+
+.meet-heading {
+ font-family: "Poppins";
+ font-weight: bold;
+ font-size: 50px;
+ text-align: center;
+ color: white;
+ padding-top:20px;
+}
+
+.member-section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:50px;
+}
+
+.member-card {
+    display:flex;
+    flex-direction: column;
+    width: 500px;
+    
+}
+
+.memeber-image {
+    width: 50%;
+}
+
+.member-title {
+     font-family: "Poppins";
+     font-weight: bold;
+     text-align: center;
+     font-size: 25px; 
+     margin: 0;
+     color:white;
+     margin-top:15px;
+     
+}
+
+.member-description {
+    margin: 0;
+    font-family: "Poppins";
+    font-size: 16px;
+    text-align: center;
+    width: 70%;
+    color: white;
+    align-self: center;
+}
