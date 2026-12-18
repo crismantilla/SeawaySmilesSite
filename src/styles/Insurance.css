@@ -1,0 +1,99 @@
+/* Convert ttf files into woff2 */
+@font-face {
+    font-family: "Poppins";
+    src: url("../../assets/fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("../../assets/fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+    font-family: "MyriadPro";
+    src: url("../../assets/fonts/MyriadPro-Regular.otf") format("opentype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
+
+.insurance-div {
+    display:flex;
+    flex-direction: column;
+    background-color: #F0F1F1;
+}
+
+.header, .header-accent {
+    font-family: "Poppins";
+    font-weight: bold;
+    font-size: 60px;
+    margin: 0;
+    text-align: center;
+    margin-block: 30px;
+}
+
+.header-accent {
+    color: #6E9C9F;
+}
+.insurance-cards {
+    display: flex;
+    flex-direction: row;
+    gap:30px;
+    justify-content: center;
+}
+.insurance-card {
+    display: flex;
+    flex-direction: row;
+    width: 600px;
+    height: 300px;
+    background-color: white;
+    border-radius: 40px;
+    margin-bottom: 80px;
+}
+
+
+
+.insurance-shield {
+
+}
+
+.insurance-text-div {
+    width: 100%;
+    align-self: center;
+}
+.insurance-description {
+    color: #8C8C8C;
+    font-family: "Poppins";
+    text-align: center;
+    max-width: 90%;
+    align-self: center;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.4;
+}
+.insurance-title, .insurance-title-accent {
+    font-family: "Poppins";
+    font-weight: bold;
+    font-size: 40px;
+    margin: 0;
+    text-align: center;
+    margin-top: 20px;
+}
+.insurance-title-accent {
+    color: #6E9C9F;
+}
+
+.insurance-text-div {
+    display: flex;
+    flex-direction: column;
+}
