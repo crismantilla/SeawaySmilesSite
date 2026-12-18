@@ -5,7 +5,7 @@ const servicesRowOne = services.slice(0,4)
 const servicesRowTwo = services.slice(4)
 export default function Services() {
   return (
-    <div id="services">
+    <div className="service-div" id="services">
       <p className="services-header">SER<span className="services-header-accent">VICES</span></p>
       <div className="service-list">
         {servicesRowOne.map(servicesNameDisplay)}
