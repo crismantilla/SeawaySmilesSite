@@ -61,16 +61,12 @@
     background-color: white;
     border-radius: clamp(1.25rem, 3vw, 2.5rem);
     margin-bottom: clamp(2rem, 4vw, 5rem);
-    padding: clamp(1rem, 2vw, 1.5rem);
 }
 
 
 
 .insurance-shield {
     flex: 0 0 22%;
-    width: 22%;
-    height: auto;
-    max-height: 10rem;
     align-self: center;
     object-fit: contain;
 }
