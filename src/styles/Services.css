@@ -54,7 +54,7 @@
   margin-top: clamp(1.5rem, 3vw, 2.5rem);
 }
 .service-icon {
-  width: min(70%, 15rem);
+  width: clamp(5.5rem, 20vw, 15rem);
   height: auto;
   align-self: center;
   margin-bottom:10px;
@@ -92,4 +92,18 @@
   margin: clamp(2rem, 5vw, 5rem) auto;
 }
 
+@media (max-width: 700px) {
+  .services-header {
+    font-size: clamp(2rem, 6vw, 2.5rem);
+  }
+
+  .service-card {
+    margin-top: 1rem;
+  }
+
+  .service-name,
+  .service-name-accent {
+    font-size: clamp(1rem, 2.5vw, 1.125rem);
+  }
+}
 
