@@ -4,6 +4,7 @@ import Carousel from "./components/Carousel";
 import Services from "./components/Services";
 import MeetTheDoctors from "./components/MeetTheDoctors";
 import Insurance from "./components/Insurance";
+import Contact from "./components/Contact";
 
 export default function App() {
   const [activeSectionid, setActiveSectionId] = useState<string>("");
@@ -36,6 +37,7 @@ export default function App() {
       <Services />
       <MeetTheDoctors />
       <Insurance />
+      <Contact />
     </div>
   )
 }
