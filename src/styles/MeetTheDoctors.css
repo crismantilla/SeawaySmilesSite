@@ -36,6 +36,16 @@
     object-fit: cover;
 }
 
+.meet-sea-turtle {
+    position: absolute;
+    z-index: 2;
+    width: clamp(280px, 29vw, 430px);
+    left: clamp(-110px, -6vw, -45px);
+    top: clamp(-72px, -5vw, -32px);
+    height: auto;
+    pointer-events: none;
+}
+
 .container {
     position: relative;
     z-index: 1;
@@ -94,6 +104,12 @@
 }
 
 @media (max-width: 600px) {
+    .meet-sea-turtle {
+        width: 210px;
+        left: -78px;
+        top: -48px;
+    }
+
     .member-card {
         flex-basis: 100%;
     }

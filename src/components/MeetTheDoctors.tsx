@@ -1,5 +1,6 @@
 import { team as team_english, teamSpanish as team_spanish } from "../constants/MeetTheDoctorsConstants"
 import underwaterBlurImage from "../assets/sea_background.png"
+import seaTurtleImage from "../assets/seaturtle.png"
 import "../styles/MeetTheDoctors.css"
 import { useLanguage } from "../LanguageContext"
 
@@ -14,6 +15,7 @@ export default function MeetTheDoctors() {
     return (
         <div className="meet-div" id="meet">
             <img className="meet-background" src={underwaterBlurImage} />
+            <img className="meet-sea-turtle" src={seaTurtleImage} alt="" />
             <div className="container">
                 <h1 className="meet-heading">{language === "english" ? "MEET OUR TEAM" : "CONOZCA A NUESTRO EQUIPO"}</h1>
                 <div className="member-section">
