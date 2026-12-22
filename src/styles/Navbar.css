@@ -44,6 +44,10 @@
     padding-inline: clamp(0.25rem, 1vw, 1rem);
 }
 
+.navbar-menu-toggle {
+    display: none;
+}
+
 .navbar-button {
     font-family: "Poppins";
     font-weight: 700;
@@ -65,7 +69,7 @@
 
 @media (max-width: 700px) {
     .navbar {
-        justify-content: center;
+        justify-content: space-between;
         flex-wrap: wrap;
     }
 
@@ -73,15 +77,57 @@
         height: 48px;
     }
 
-    .navbar-buttons-container {
-        width: 100%;
+    .navbar-menu-toggle {
+        display: inline-flex;
+        flex-direction: column;
         justify-content: center;
-        gap: 0.5rem 1rem;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 10px;
+        border: 0;
+        border-radius: 4px;
+        background: transparent;
+        cursor: pointer;
+    }
+
+    .navbar-menu-toggle span {
+        width: 24px;
+        height: 2px;
+        border-radius: 2px;
+        background-color: #416361;
+        transition: transform 150ms ease, opacity 150ms ease;
+    }
+
+    .navbar-menu-toggle.is-open span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .navbar-menu-toggle.is-open span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .navbar-menu-toggle.is-open span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .navbar-buttons-container {
+        display: none;
+    }
+
+    .navbar-buttons-container.is-open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        gap: 0;
         padding: 0 0 0.75rem;
     }
 
     .navbar-button {
-        font-size: 0.7rem;
+        padding: 0.75rem;
+        font-size: 0.8rem;
+        text-align: center;
     }
 
     .navbar-button-active {
