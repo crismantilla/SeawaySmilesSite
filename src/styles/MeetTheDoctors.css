@@ -25,23 +25,29 @@
 
 .meet-div {
     display:grid;
+    position: relative;
 }
 .meet-background {
-    z-index:-10;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
     width: 100%;
-    grid-area: 1/1;
+    height: 100%;
+    object-fit: cover;
 }
 
 .container {
-    grid-area: 1/1;
+    position: relative;
+    z-index: 1;
+    padding: 0 clamp(1rem, 4vw, 4rem) clamp(2rem, 5vw, 4rem);
 }
 .meet-heading {
  font-family: "Poppins";
  font-weight: bold;
- font-size: 50px;
+ font-size: clamp(2rem, 4vw, 3.125rem);
  text-align: center;
  color: white;
- padding-top:20px;
+ padding-top:clamp(1rem, 2vw, 1.5rem);
 }
 
 .member-section {
@@ -49,25 +55,28 @@
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    gap:50px;
+    gap:clamp(1.5rem, 4vw, 3.125rem);
 }
 
 .member-card {
     display:flex;
     flex-direction: column;
-    width: 500px;
+    flex: 1 1 280px;
+    max-width: 500px;
+    min-width: 0;
     
 }
 
-.memeber-image {
-    width: 50%;
+.member-image {
+    width: min(70%, 22rem);
+    align-self: center;
 }
 
 .member-title {
      font-family: "Poppins";
      font-weight: bold;
      text-align: center;
-     font-size: 25px; 
+     font-size: clamp(1.125rem, 1.5vw, 1.5625rem);
      margin: 0;
      color:white;
      margin-top:15px;
@@ -77,9 +86,19 @@
 .member-description {
     margin: 0;
     font-family: "Poppins";
-    font-size: 16px;
+    font-size: clamp(0.875rem, 1vw, 1rem);
     text-align: center;
-    width: 70%;
+    width: min(100%, 25rem);
     color: white;
     align-self: center;
+}
+
+@media (max-width: 600px) {
+    .member-card {
+        flex-basis: 100%;
+    }
+
+    .member-image {
+        width: min(65%, 18rem);
+    }
 }

@@ -18,13 +18,22 @@
 .slide2-text {
   position: absolute;
   top: 5%;
-  left: 60%;
-  width: 30%;
+  left: 55%;
+  width: 40%;
   height: auto;
   font-family: "Poppins";
   font-weight:700;
-  font-size: 75px;
+  font-size: clamp(1.25rem, 4vw, 4.6875rem);
   line-height: 1.05;
   text-align: end;
   color: #538986;
+}
+
+@media (max-width: 600px) {
+  .slide2-text {
+    top: 5%;
+    left: 40%;
+    width: 55%;
+    font-size: clamp(0.875rem, 4.5vw, 1.5rem);
+  }
 }

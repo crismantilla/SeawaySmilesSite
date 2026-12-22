@@ -28,11 +28,11 @@
   height: auto;
   font-family: "Poppins";
   font-weight:700;
-  font-size: 75px;
+  font-size: clamp(2.5rem, 5vw, 4.6875rem);
   line-height: 1.05;
   text-align: center;
   margin: 0;
-  margin-top: 40px;
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .services-header-accent {
@@ -43,16 +43,18 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
+  gap: clamp(1rem, 2vw, 2rem);
 }
 .service-card {
-  width: 350px;
+  flex: 1 1 250px;
+  max-width: 350px;
+  min-width: 0;
   display:flex;
   flex-direction: column;
-  margin-top:40px;
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
 }
 .service-icon {
-  width: 70%;
+  width: min(70%, 15rem);
   height: auto;
   align-self: center;
   margin-bottom:10px;
@@ -61,7 +63,7 @@
 .service-name-accent {
   margin: 0 auto;
   color: #101010;
-  font-size: 28px;
+  font-size: clamp(1.15rem, 1.5vw, 1.75rem);
   font-weight: 700;
   line-height: 1.0;
   text-align: center;
@@ -79,14 +81,15 @@
   margin: 0 auto;
   margin-top:10px;
   color: #a7a9ac;
-  font-size: 16px;
+  font-size: clamp(0.875rem, 1vw, 1rem);
   line-height: 1.2;
   font-family: "Poppins";
   text-align: center;
 }
 
 .service-div {
-  margin: 80px
+  width: min(100% - 2 * clamp(1rem, 5vw, 5rem), 100rem);
+  margin: clamp(2rem, 5vw, 5rem) auto;
 }
 
 

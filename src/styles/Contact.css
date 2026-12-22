@@ -8,18 +8,20 @@
 }
 
 .contact-container {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
 }
 .map-container {
     display: flex;
     flex-direction: column;
+    min-width: 0;
 }
 
 .address-container {
-    height: 40px;
+    min-height: 40px;
     align-content: center;
     background-color: #416361;
+    padding: 0.5rem;
 }
 
 .address {
@@ -27,22 +29,22 @@
     font-family: "Poppins";
     margin: 0;
     text-align: center;
-    font-size:20px;
+    font-size: clamp(0.75rem, 1vw, 1.25rem);
 }
 
 .contacts-container {
     display: flex;
     flex-direction: column;
-    margin-top:40px;
+    margin-top:clamp(1.5rem, 3vw, 2.5rem);
     width: 100%;
+    min-width: 0;
 }
 .contact-card-div {
-    margin-left:40px;
-    margin-right:40px;
+    margin-inline:clamp(1rem, 3vw, 2.5rem);
 }
 .contact-header {
     font-family: "Poppins";
-    font-size: 60px;
+    font-size: clamp(2rem, 4vw, 3.75rem);
     font-weight: bold;
     color: white;
     margin: 0;
@@ -51,32 +53,35 @@
     display: flex;
     flex-direction: row;
     gap:10px;
+    align-items: center;
 }
 
 .contact-icon {
     border-radius: 50%;
-    height:100%;
-    width: auto;
-    align-self: center;
+    flex: 0 0 2rem;
+    width: 2rem;
+    height: 2rem;
+    object-fit: contain;
 }
 
 .contact-text {
-    font-size: 20px;
+    font-size: clamp(0.875rem, 1.1vw, 1.25rem);
     font-family: "Poppins";
     color: white;
     margin:0;
+    overflow-wrap: anywhere;
 }
 
 .contact-bottom-right-div {
     display:flex;
     justify-content: space-between;
-    margin-left:20px;
-    margin-right:20px;
+    gap:1rem;
+    margin-inline:clamp(1rem, 2vw, 1.25rem);
     margin-top:25px;
 }
 
 .contact-bottom-text {
-    font-size: 15px;
+    font-size: clamp(0.7rem, 0.8vw, 0.9375rem);
     font-family: "Poppins";
     color: white;
     margin: 0;
@@ -87,11 +92,21 @@
     display:flex;
     border-radius: 50%;
     gap:20px;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.social-links img {
+    display: block;
+    width: clamp(1.75rem, 3vw, 2.5rem);
+    height: auto;
 }
 
 .map {
-    width:1100px;
-    height:400px;
+    display: block;
+    width:100%;
+    aspect-ratio: 11 / 4;
+    height:auto;
     background-color:blue;
 }
 
@@ -112,4 +127,21 @@
 }
 .map {
     border: 0;
+}
+
+@media (max-width: 800px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contacts-container {
+        margin: 2rem 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-bottom-right-div {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
 }

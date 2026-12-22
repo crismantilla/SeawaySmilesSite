@@ -31,12 +31,13 @@
     display:flex;
     flex-direction: column;
     background-color: #F0F1F1;
+    padding-inline: clamp(1rem, 3vw, 2rem);
 }
 
 .header, .header-accent {
     font-family: "Poppins";
     font-weight: bold;
-    font-size: 60px;
+    font-size: clamp(2.25rem, 4vw, 3.75rem);
     margin: 0;
     text-align: center;
     margin-block: 30px;
@@ -47,27 +48,36 @@
 }
 .insurance-cards {
     display: flex;
-    flex-direction: row;
-    gap:30px;
+    flex-wrap: wrap;
+    gap: clamp(1rem, 2vw, 1.875rem);
     justify-content: center;
 }
 .insurance-card {
     display: flex;
-    flex-direction: row;
-    width: 600px;
-    height: 300px;
+    flex: 1 1 22rem;
+    max-width: 37.5rem;
+    min-width: 0;
+    min-height: 18.75rem;
     background-color: white;
-    border-radius: 40px;
-    margin-bottom: 80px;
+    border-radius: clamp(1.25rem, 3vw, 2.5rem);
+    margin-bottom: clamp(2rem, 4vw, 5rem);
+    padding: clamp(1rem, 2vw, 1.5rem);
 }
 
 
 
 .insurance-shield {
-
+    flex: 0 0 22%;
+    width: 22%;
+    height: auto;
+    max-height: 10rem;
+    align-self: center;
+    object-fit: contain;
 }
 
 .insurance-text-div {
+    flex: 1;
+    min-width: 0;
     width: 100%;
     align-self: center;
 }
@@ -78,13 +88,13 @@
     max-width: 90%;
     align-self: center;
     margin: 0;
-    font-size: 18px;
+    font-size: clamp(0.875rem, 1vw, 1.125rem);
     line-height: 1.4;
 }
 .insurance-title, .insurance-title-accent {
     font-family: "Poppins";
     font-weight: bold;
-    font-size: 40px;
+    font-size: clamp(1.5rem, 2.2vw, 2.5rem);
     margin: 0;
     text-align: center;
     margin-top: 20px;
@@ -96,4 +106,16 @@
 .insurance-text-div {
     display: flex;
     flex-direction: column;
+}
+
+@media (max-width: 480px) {
+    .insurance-card {
+        flex-basis: 100%;
+        min-height: 0;
+    }
+
+    .insurance-shield {
+        flex-basis: 18%;
+        width: 18%;
+    }
 }
