@@ -2,6 +2,7 @@ import { contacts } from "../constants/ContactConstants"
 import facebookIcon from "../assets/icons/facebookIcon.png"
 import instagramIcon from "../assets/icons/instagramIcon.png"
 import "../styles/Contact.css"
+import privacy from "../assets/3. English Notice of Privacy Pratices  - 2026.pdf"
 
 export default function Contact() {
     return (
@@ -29,8 +30,10 @@ export default function Contact() {
                     </div>
                     <div className="contact-bottom-right-div">
                         <div className="contact-bottom-text">
-                            <p className="contact-bottom-text">Copyright @ ???. All Rights Reserved.</p>
+                            <p className="contact-bottom-text">Copyright @ SeawaySmiles. All Rights Reserved.</p>
+                            <a href={privacy}>
                             <p className="contact-bottom-text">Privacy Policy |</p>
+                            </a>
                         </div>
                         <div className="social-links">
                             <a href="https://youtube.com">
