@@ -17,3 +17,12 @@ body {
 img {
   max-width: 100%;
 }
+
+.blue-separator {
+  display: block;
+}
+
+.white-separator {
+  display: block;
+  transform: rotate(180deg);
+}

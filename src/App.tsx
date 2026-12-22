@@ -5,13 +5,15 @@ import Services from "./components/Services";
 import MeetTheDoctors from "./components/MeetTheDoctors";
 import Insurance from "./components/Insurance";
 import Contact from "./components/Contact";
+import blueSeperator from "./assets/blue_seperator.png"
+import whiteSeperator from "./assets/white_seperator.png"
 
 export default function App() {
   const [activeSectionid, setActiveSectionId] = useState<string>("");
   
   // Section detection (for navbar)
   useEffect(() => {
-    const sectionIds = ["home", "about", "services", "meet", "financing", "testimonial", "contact"];
+    const sectionIds = ["home", "about", "services", "meet", "financing", "testimonial", "insurance", "contact"];
     const sections = sectionIds.map((id) => document.getElementById(id))
       .filter((element): element is HTMLElement => element !== null);
 
@@ -34,7 +36,9 @@ export default function App() {
     <div>
       <Navbar activeSectionId={activeSectionid}/>
       <Carousel />
+      <div><img className="white-separator" src={whiteSeperator} alt="" /></div>
       <Services />
+      <div ><img className="blue-separator" src={blueSeperator} alt="" /></div>
       <MeetTheDoctors />
       <Insurance />
       <Contact />
