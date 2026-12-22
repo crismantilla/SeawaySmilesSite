@@ -75,13 +75,16 @@
 
 @media (max-width: 600px) {
   .slide1-text-container {
-    top: 8%;
-    left: 8%;
-    width: 84%;
+    top: 5%;
+    left: 5%;
+    width: 64%;
+    max-height: 86%;
+    overflow-y: auto;
     border-radius: 1.5rem;
   }
 
   .slide1-text-container::before {
+    inset: 0;
     border-radius: 2rem;
   }
 }
@@ -92,7 +95,7 @@
   }
 
   .slide1-header {
-    font-size: 1.5rem;
+    font-size: clamp(1rem, 5vw, 1.5rem);
   }
 }
 

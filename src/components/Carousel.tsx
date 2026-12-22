@@ -23,7 +23,7 @@ export default function Carousel() {
 
     const timer = window.setInterval(() => {
       setActiveSlide((current) => (current + 1) % carouselSlideCount)
-    }, 30000)
+    }, 10000)
 
     return () => window.clearInterval(timer)
   }, [])
