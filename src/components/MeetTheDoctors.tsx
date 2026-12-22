@@ -4,10 +4,10 @@ import "../styles/MeetTheDoctors.css"
 
 export default function MeetTheDoctors() {
     return (
-        <div className="meet-div">
+        <div className="meet-div" id="meet">
             <img className="meet-background" src={underwaterBlurImage} />
             <div className="container">
-                <h1 className="meet-heading" id="meet">MEET OUR TEAM</h1>
+                <h1 className="meet-heading">MEET OUR TEAM</h1>
                 <div className="member-section">
                     {team.map((member) => 
                     (

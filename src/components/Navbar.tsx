@@ -4,11 +4,12 @@ import { createContext, useContext } from "react"
 
 const navbarButtons: NavbarButtonProps[] = [
     {text:"HOME", href:"#home"},
-    {text:"ABOUT US", href:"#about"},
+    //{text:"ABOUT US", href:"#about"},
     {text:"SERVICES", href:"#services"},
     {text:"MEET THE DOCTOR'S", href:"#meet"},
-    {text:"FINANCING", href:"#financing"},
-    {text:"TESTIMONIAL", href:"#testimonial"},
+    //{text:"FINANCING", href:"#financing"},
+    //{text:"TESTIMONIAL", href:"#testimonial"},
+    {text:"INSURANCE", href:"#insurance"},
     {text:"CONTACT", href:"#contact"},
 ]
 
