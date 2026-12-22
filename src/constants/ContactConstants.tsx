@@ -19,3 +19,22 @@ export const contacts = [
         text: "www.seawaysmiles.com"
     },
 ]
+
+export const contactsSpanish = [
+    {
+        image: phoneIcon,
+        text: "Principal: (561) 463-55"
+    },
+    {
+        image: phoneIcon,
+        text: "Fax: (561) 463-6665"
+    },
+    {
+        image: emailIcon,
+        text: "info@seawaysmiles.com"
+    },
+    {
+        image: pointerIcon,
+        text: "www.seawaysmiles.com"
+    },
+]

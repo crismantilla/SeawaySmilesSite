@@ -85,6 +85,55 @@
     }
 
     .navbar-button-active {
+        height: 10px;
+    }
+}
+
+.navbar-left{
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.language-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.language-button {
+    border: 0;
+    background: transparent;
+    color: #416361;
+    cursor: pointer;
+    font: inherit;
+    font-family: "Poppins";
+    font-size: clamp(0.65rem, 0.8vw, 1rem);
+    font-weight: bold;
+    padding: 0.5rem 0.15rem;
+    position: relative;
+}
+
+.language-button-active {
+    color: #6B9E8B;
+}
+
+.language-button-active::after {
+    background-color: #6B9E8B;
+    content: "";
+    height: 4px;
+    left: 0;
+    position: absolute;
+    top: 100%;
+    width: 100%;
+}
+
+.language-divider {
+    color: #416361;
+}
+
+@media (max-width: 700px) {
+    .language-button-active::after {
         height: 4px;
     }
 }

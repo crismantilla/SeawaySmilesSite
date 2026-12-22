@@ -1,10 +1,19 @@
-import { contacts } from "../constants/ContactConstants"
+import { contacts as contacts_english, contactsSpanish as contacts_spanish } from "../constants/ContactConstants"
 import facebookIcon from "../assets/icons/facebookIcon.png"
 import instagramIcon from "../assets/icons/instagramIcon.png"
 import "../styles/Contact.css"
 import privacy from "../assets/3. English Notice of Privacy Pratices  - 2026.pdf"
+import privacySpanish from "../assets/4. Spanish English Notice of Privacy Pratices  - 2026.pdf"
+import { useLanguage } from "../LanguageContext"
 
+const contacts = {
+    english: contacts_english,
+    spanish: contacts_spanish,
+}
 export default function Contact() {
+    const { language } = useLanguage()
+    const localizedContacts = language === "english" ? contacts.english : contacts.spanish
+
     return (
         <div className="contact-div" id="contact">
             <div className="contact-dividing-line" />
@@ -17,11 +26,11 @@ export default function Contact() {
                 </div>
                 <div className="contacts-container">
                     <div className="contact-card-div">
-                            <p className="contact-header">CONTACT US</p>
+                            <p className="contact-header">{language === "english" ? "CONTACT US" : "CONTÁCTENOS"}</p>
                             <div className="dividing-line" />
                             <div className="contacts">
-                                {contacts.map((contact) => (
-                                    <div className="contact-card">
+                                {localizedContacts.map((contact) => (
+                                    <div className="contact-card" key={contact.text}>
                                         <img className="contact-icon" src={contact.image}/>
                                         <p className="contact-text">{contact.text}</p>
                                     </div>
@@ -30,9 +39,9 @@ export default function Contact() {
                     </div>
                     <div className="contact-bottom-right-div">
                         <div className="contact-bottom-text">
-                            <p className="contact-bottom-text">Copyright @ SeawaySmiles. All Rights Reserved.</p>
-                            <a href={privacy}>
-                            <p className="contact-bottom-text">Privacy Policy |</p>
+                            <p className="contact-bottom-text">{language === "english" ? "Copyright @ SeawaySmiles. All Rights Reserved." : "Copyright @ SeawaySmiles. Todos los derechos reservados."}</p>
+                            <a href={language === "english" ? privacy : privacySpanish}>
+                            <p className="contact-bottom-text">{language === "english" ? "Privacy Policy |" : "Aviso de privacidad |"}</p>
                             </a>
                         </div>
                         <div className="social-links">

@@ -77,3 +77,57 @@ extractions • Emergency root canal
 treatment`,
   },
 ]
+
+export const servicesSpanish = [
+  {
+    name: 'PREVENTIVO Y\n\rDIAGNÓSTICO',
+    image: clipboardIcon,
+    description: `Exámenes periódicos y de emergencia • Limpiezas dentales • Radiografías digitales
+(interproximales, periapicales y panorámicas) • Detección de cáncer oral • Tratamientos con flúor •
+Selladores dentales • Instrucciones de higiene oral y asesoría nutricional • Evaluación y registro periodontal`,
+  },
+  {
+    name: 'ODONTOLOGÍA\n\rRESTAURADORA',
+    image: crackedToothIcon,
+    description: `• Empastes del color del diente (resina) • Coronas (porcelana, cerámica, metal y zirconio) • Puentes •
+Dentaduras completas y parciales • Reconstrucciones de muñones • Restauración de implantes dentales`,
+  },
+  {
+    name: 'TRATAMIENTO DE\n\rCONDUCTO',
+    image: injectIcon,
+    description: `• Tratamiento de conducto (dientes frontales, premolares y molares) • Pulpectomía y pulpotomía de emergencia`,
+  },
+  {
+    name: 'CUIDADO\nPERIODONTAL',
+    image: gumCareIcon,
+    description: '• Raspado y alisado radicular (limpieza profunda) • Mantenimiento periodontal',
+  },
+  {
+    name: 'CIRUGÍA\nORAL',
+    image: incisionIcon,
+    description: '• Extracciones simples • Extracciones quirúrgicas',
+  },
+  {
+    name: 'ODONTOLOGÍA\nCOSMÉTICA',
+    image: sparkleIcon,
+    description: '• Blanqueamiento dental para llevar a casa • Carillas de porcelana • Adhesión de resina',
+  },
+  {
+    name: 'ODONTOLOGÍA\nPEDIÁTRICA',
+    image: childSmileIcon,
+    description: `Exámenes de primera visita y salud oral infantil • Limpiezas para niños y barniz de flúor •
+Selladores para molares permanentes • Pulpotomía (tratamiento del nervio del diente de leche) • Coronas de acero inoxidable •
+Empastes del color del diente para niños • Mantenedores de espacio • Extracción de dientes de leche • Aplicación de fluoruro diamino de plata (SDF)`,
+  },
+  {
+    name: 'ANESTESIA Y\nCOMODIDAD',
+    image: anesthesiaIcon,
+    description: '• Anestesia local • Óxido nitroso (gas hilarante)',
+  },
+  {
+    name: 'ATENCIÓN DENTAL\nDE EMERGENCIA',
+    image: emergencyIcon,
+    description: `• Tratamiento del dolor de muelas • Tratamiento de abscesos • Extracciones de emergencia •
+Tratamiento de conducto de emergencia`,
+  },
+]

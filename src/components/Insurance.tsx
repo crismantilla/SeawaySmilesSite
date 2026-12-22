@@ -1,18 +1,27 @@
-import { insurances } from "../constants/InsuranceConstants"
+import { insurances as insurances_english, insurancesSpanish as insurances_spanish } from "../constants/InsuranceConstants"
 import insuranceShieldBackground from "../assets/icons/insuranceShieldBackgroundPng.png"
 import insuranceShield from "../assets/icons/insuranceShieldPng.png"
 import "../styles/Insurance.css"
+import { useLanguage } from "../LanguageContext"
+
+const insurances = {
+    english: insurances_english,
+    spanish: insurances_spanish,
+}
+
 export default function Insurance() {
+    const { language } = useLanguage()
+    const localizedInsurances = language === "english" ? insurances.english : insurances.spanish
     
     return (
         <div className="insurance-div" id="insurance">
-            <p className="header">INSU<span className="header-accent">RANCE</span></p>
+            <p className="header">{language === "english" ? <>INSU<span className="header-accent">RANCE</span></> : <>SEGU<span className="header-accent">ROS</span></>}</p>
             <div className="insurance-cards">
-            {insurances.map((insurance) => 
+            {localizedInsurances.map((insurance) =>
             { 
             const insuranceAccentIndex = insurance.title.indexOf("\r")
             return (
-                <div className="insurance-card">
+                <div className="insurance-card" key={insurance.title}>
                     <div className="insurance-shield-background" style={{ backgroundImage: `url(${insuranceShieldBackground})` }}>
                         <img className="insurance-shield" src={insuranceShield} alt="" />
                     </div>

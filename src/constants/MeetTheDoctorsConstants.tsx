@@ -31,3 +31,30 @@ and sharing smiles through social media.`,
         "image": samanthaPicture
     },
 ]
+
+export const teamSpanish = [
+    {
+        "title": "DRA. MOREL - DENTISTA",
+        "description": `
+        Nuestra querida Dra. Morel disfruta pasar tiempo de calidad con sus hijos,
+         asistir a la iglesia, viajar, ver películas y sumergirse en un buen libro durante su tiempo libre.`,
+        "image": drMorelPicture
+    },
+    {
+        "title": "YANDRIS - HIGIENISTA DENTAL",
+        "description": `Nuestra maravillosa higienista, Yandris, disfruta
+asistir a servicios y eventos en la iglesia,
+así como crear recuerdos especiales con su hija.
+Una de sus formas favoritas de pasar tiempo
+de calidad juntas es visitar el parque.`,
+        "image": yandrisPicture
+    },
+    {
+        "title": "SAMANTHA MÁRQUEZ",
+        "description": `Cuenta con un título en Ciencias Biológicas.
+Disfruta aportando creatividad y organización
+a la oficina, a la vez que conecta con los pacientes
+y comparte sonrisas a través de las redes sociales.`,
+        "image": samanthaPicture
+    },
+]

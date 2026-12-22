@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import LanguageContext, { type Language } from "./LanguageContext";
 import Navbar from "./components/Navbar"
 import Carousel from "./components/Carousel";
 import Services from "./components/Services";
@@ -10,6 +11,10 @@ import whiteSeperator from "./assets/white_seperator.png"
 
 export default function App() {
   const [activeSectionid, setActiveSectionId] = useState<string>("");
+  const [language, setLanguage] = useState<Language>(() => {
+    const browserLanguage = typeof navigator === "undefined" ? "" : navigator.language.toLowerCase()
+    return browserLanguage.startsWith("es") ? "spanish" : "english"
+  });
   
   // Section detection (for navbar)
   useEffect(() => {
@@ -33,15 +38,17 @@ export default function App() {
   }, []);
   
   return (
-    <div>
-      <Navbar activeSectionId={activeSectionid}/>
-      <Carousel />
-      <div><img className="white-separator" src={whiteSeperator} alt="" /></div>
-      <Services />
-      <div ><img className="blue-separator" src={blueSeperator} alt="" /></div>
-      <MeetTheDoctors />
-      <Insurance />
-      <Contact />
-    </div>
+    <LanguageContext.Provider value={{ language, setLanguage }}>
+      <div>
+        <Navbar activeSectionId={activeSectionid}/>
+        <Carousel />
+        <div><img className="white-separator" src={whiteSeperator} alt="" /></div>
+        <Services />
+        <div ><img className="blue-separator" src={blueSeperator} alt="" /></div>
+        <MeetTheDoctors />
+        <Insurance />
+        <Contact />
+      </div>
+    </LanguageContext.Provider>
   )
 }
