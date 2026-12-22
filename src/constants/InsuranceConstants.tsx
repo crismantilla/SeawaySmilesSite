@@ -3,8 +3,7 @@ export const insurances = [
         title: "PPO \rPLANS:",
         description: `Aetna, AFLAC, Ameritas, Cigna (DPPO), Delta
         Dental PPO, Delta Dental Premier, FCL – Blue
-        Dental Choice, FCL – Cosmetic Dental
-        Discount Program, GEHA Connection,
+        Dental Choice, FCL – GEHA Connection,
         Guardian, Humana, MetLife, Premier PPO,
         Principal, SunLife/DHA (TPA Only), United
         Concordia (Third Party Affiliation – Certain
