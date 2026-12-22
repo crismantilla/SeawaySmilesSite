@@ -31,8 +31,8 @@
 .navbar-icon {
     justify-self: start;
     width: auto;
-    height: clamp(48px, 5vw, 72px);
-    padding: 6px;
+    height: clamp(48px, 5vw, 92px);
+    padding: 10px;
 }
 
 .navbar-buttons-container {
