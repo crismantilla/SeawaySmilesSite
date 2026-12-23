@@ -11,15 +11,19 @@ import whiteSeperator from "./assets/white_seperator.png"
 import "./styles/Fonts.css"
 
 export default function App() {
-  const [activeSectionid, setActiveSectionId] = useState<string>("");
+  const [activeSectionId, setActiveSectionId] = useState("");
   const [language, setLanguage] = useState<Language>(() => {
     const browserLanguage = typeof navigator === "undefined" ? "" : navigator.language.toLowerCase()
     return browserLanguage.startsWith("es") ? "spanish" : "english"
   });
+
+  useEffect(() => {
+    document.documentElement.lang = language === "spanish" ? "es" : "en";
+  }, [language]);
   
   // Section detection (for navbar)
   useEffect(() => {
-    const sectionIds = ["home", "about", "services", "meet", "financing", "testimonial", "insurance", "contact"];
+    const sectionIds = ["home", "services", "meet", "insurance", "contact"];
     const sections = sectionIds.map((id) => document.getElementById(id))
       .filter((element): element is HTMLElement => element !== null);
 
@@ -41,7 +45,7 @@ export default function App() {
   return (
     <LanguageContext.Provider value={{ language, setLanguage }}>
       <div>
-        <Navbar activeSectionId={activeSectionid}/>
+        <Navbar activeSectionId={activeSectionId}/>
         <Carousel />
         <div><img className="white-separator" src={whiteSeperator} alt="" /></div>
         <Services />

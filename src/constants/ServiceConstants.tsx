@@ -40,17 +40,17 @@ pulpectomy and pulpotomy`,
   {
     name: 'PERIODONTAL\n(GUM) CARE',
     image: gumCareIcon,
-    description: '• Scaling and root planing (deep cleaning) •Periodontal maintenance',
+    description: '• Scaling and root planing (deep cleaning) • Periodontal maintenance',
   },
   {
     name: 'ORAL\nSURGERY',
     image: incisionIcon,
-    description: '• Simple extractions • Surgicalextractions',
+    description: '• Simple extractions • Surgical extractions',
   },
   {
     name: 'COSMETIC\nDENTISTRY',
     image: sparkleIcon,
-    description: '• Take-home teeth whitening •Porcelain veneers • Composite bonding',
+    description: '• Take-home teeth whitening • Porcelain veneers • Composite bonding',
   },
   {
     name: "CHILDREN'S\nDENTISTRY",

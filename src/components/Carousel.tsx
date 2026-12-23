@@ -58,7 +58,7 @@ export default function Carousel() {
         </div>
         <div className="carousel-slide">
           <img className="carousel-image" src={patient} alt="" />
-          <img className="slide3-logo" src={seaTurtleLogo}/>
+          <img className="slide3-logo" src={seaTurtleLogo} alt="" />
         </div>
       </div>
       <div className="carousel-dots">

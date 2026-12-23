@@ -4,7 +4,7 @@ import pointerIcon from "../assets/icons/pointerIcon.png"
 export const contacts = [
     {
         image: phoneIcon,
-        text: "Main: (561) 463-55"
+        text: "Main: (561) 463-5550"
     },
     {
         image: phoneIcon,
@@ -23,7 +23,7 @@ export const contacts = [
 export const contactsSpanish = [
     {
         image: phoneIcon,
-        text: "Principal: (561) 463-55"
+        text: "Principal: (561) 463-5550"
     },
     {
         image: phoneIcon,

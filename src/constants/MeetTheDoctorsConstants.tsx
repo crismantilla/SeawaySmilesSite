@@ -4,7 +4,7 @@ import samanthaPicture from "../assets/people/samantha.png"
 
 export const team = [
     {
-        "title": "DR.MOREL - DENTIST",
+        "title": "DR. MOREL - DENTIST",
         "description": `
         Our beloved Dr. Morel enjoys spending
         quality time with her children, attending
@@ -50,7 +50,7 @@ de calidad juntas es visitar el parque.`,
         "image": yandrisPicture
     },
     {
-        "title": "SAMANTHA MÁRQUEZ - ",
+        "title": "SAMANTHA MÁRQUEZ - COORDINADORA DE TRATAMIENTO",
         "description": `Cuenta con un título en Ciencias Biológicas.
 Disfruta aportando creatividad y organización
 a la oficina, a la vez que conecta con los pacientes

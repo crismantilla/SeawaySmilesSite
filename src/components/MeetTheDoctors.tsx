@@ -14,7 +14,7 @@ export default function MeetTheDoctors() {
 
     return (
         <div className="meet-div" id="meet">
-            <img className="meet-background" src={underwaterBlurImage} />
+            <img className="meet-background" src={underwaterBlurImage} alt="" />
             <img className="meet-sea-turtle" src={seaTurtleImage} alt="" />
             <div className="container">
                 <h1 className="meet-heading">{language === "english" ? "MEET OUR TEAM" : "CONOZCA A NUESTRO EQUIPO"}</h1>
@@ -22,7 +22,7 @@ export default function MeetTheDoctors() {
                     {localizedTeam.map((member) =>
                     (
                         <div className="member-card" key={member.title}>
-                            <img className="member-image" src={member.image} />
+                            <img className="member-image" src={member.image} alt={member.title} />
                             <p className="member-title">{member.title}</p>
                             <p className="member-description">{member.description}</p>
                         </div>

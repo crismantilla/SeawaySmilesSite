@@ -1,6 +1,4 @@
 import { contacts as contacts_english, contactsSpanish as contacts_spanish } from "../constants/ContactConstants"
-import facebookIcon from "../assets/icons/facebookIcon.png"
-import instagramIcon from "../assets/icons/instagramIcon.png"
 import "../styles/Contact.css"
 import privacy from "../assets/3. English Notice of Privacy Pratices  - 2026.pdf"
 import privacySpanish from "../assets/4. Spanish English Notice of Privacy Pratices  - 2026.pdf"
@@ -20,11 +18,6 @@ export default function Contact() {
             <div className="contact-dividing-line" />
             <div className="contact-container">
                 <div className="map-container">
-                    {/**
-                     * Not using embed API due to possible data collection. Code will be left commented, it has been replaced with an image.
-                     * 
-                     * <iframe className="map" src={`https://www.google.com/maps/embed/v1/place?q=5100%20S%20Dixie%20Hwy%2C%20suite%202%2C%20West%20Palm%20Beach%2C%20FL%2033405%2C%20US&key=${import.meta.env.VITE_MAPS_KEY}`}></iframe>
-                     */}
                     <a
                         className="map-link"
                         href="https://www.google.com/maps/search/?api=1&query=5100%20S%20Dixie%20Hwy%2C%20suite%202%2C%20West%20Palm%20Beach%2C%20FL%2033405%2C%20US"
@@ -45,7 +38,7 @@ export default function Contact() {
                             <div className="contacts">
                                 {localizedContacts.map((contact) => (
                                     <div className="contact-card" key={contact.text}>
-                                        <img className="contact-icon" src={contact.image}/>
+                                        <img className="contact-icon" src={contact.image} alt="" />
                                         <p className="contact-text">{contact.text}</p>
                                     </div>
                                 ))}
@@ -53,17 +46,9 @@ export default function Contact() {
                     </div>
                     <div className="contact-bottom-right-div">
                         <div className="contact-bottom-text">
-                            <p className="contact-bottom-text">{language === "english" ? "Copyright @ SeawaySmiles. All Rights Reserved." : "Copyright @ SeawaySmiles. Todos los derechos reservados."}</p>
+                            <p className="contact-bottom-text">{language === "english" ? "© Seaway Smiles. All Rights Reserved." : "© Seaway Smiles. Todos los derechos reservados."}</p>
                             <a href={language === "english" ? privacy : privacySpanish}>
                             <p className="contact-bottom-text">{language === "english" ? "Privacy Policy |" : "Aviso de privacidad |"}</p>
-                            </a>
-                        </div>
-                        <div className="social-links">
-                            <a href="https://youtube.com">
-                                <img src={facebookIcon}/>
-                            </a>
-                            <a href="https://youtube.com">
-                                <img src={instagramIcon}/>
                             </a>
                         </div>
                     </div>

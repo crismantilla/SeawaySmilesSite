@@ -88,20 +88,6 @@
     margin-top:5px;
 }
 
-.social-links {
-    display:flex;
-    border-radius: 50%;
-    gap:20px;
-    flex-shrink: 0;
-    align-items: center;
-}
-
-.social-links img {
-    display: block;
-    width: clamp(1.75rem, 3vw, 2.5rem);
-    height: auto;
-}
-
 .map-link {
     display: block;
     width: 100%;

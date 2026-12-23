@@ -73,9 +73,7 @@ interface NavbarButtonProps {
 }
 function NavbarButton({text,href} : NavbarButtonProps) {
     const activeId = useContext(ActiveSectionContext)
-    const isActive = href.startsWith("#") ? "#"+activeId === href : window.location.pathname === href;
-    // TODO: Whenever routing to other pages is made, change the check to be related to that router library,
-    //  as window.location.pathname will not work for client-side routing.
+    const isActive = "#" + activeId === href;
     return (
         <>
             <a className="navbar-button" href={href}>
