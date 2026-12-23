@@ -1,32 +1,3 @@
-/* Convert ttf files into woff2 */
-@font-face {
-    font-family: "Poppins";
-    src: url("../../assets/fonts/Poppins-Regular.ttf") format("truetype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-  font-family: "Poppins";
-  src: url("../../assets/fonts/Poppins-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-    font-family: "MyriadPro";
-    src: url("../../assets/fonts/MyriadPro-Regular.otf") format("opentype");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-}
-
-
-
-
-
 .insurance-div {
     display:flex;
     flex-direction: column;
@@ -44,7 +15,7 @@
 }
 
 .header-accent {
-    color: #6E9C9F;
+    color: #529DA1;
 }
 .insurance-cards {
     display: flex;
@@ -107,7 +78,7 @@
     margin-top: 20px;
 }
 .insurance-title-accent {
-    color: #6E9C9F;
+    color: #529DA1;
 }
 
 .insurance-text-div {

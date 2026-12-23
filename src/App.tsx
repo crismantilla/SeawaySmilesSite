@@ -8,6 +8,7 @@ import Insurance from "./components/Insurance";
 import Contact from "./components/Contact";
 import blueSeperator from "./assets/blue_seperator.png"
 import whiteSeperator from "./assets/white_seperator.png"
+import "./styles/Fonts.css"
 
 export default function App() {
   const [activeSectionid, setActiveSectionId] = useState<string>("");

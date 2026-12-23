@@ -1,7 +1,6 @@
-/* Convert ttf files into woff2 */
 @font-face {
     font-family: "Poppins";
-    src: url("../assets/fonts/Poppins-Regular.ttf") format("truetype");
+    src: url("../assets/fonts/Poppins-Regular.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -9,7 +8,7 @@
 
 @font-face {
   font-family: "Poppins";
-  src: url("../assets/fonts/Poppins-Bold.ttf") format("truetype");
+  src: url("../assets/fonts/Poppins-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -48,14 +47,14 @@
     font-family: "Poppins";
     font-weight: 700;
     white-space: nowrap;
-    color: #416361;
+    color: #266361;
     text-decoration: none;
     position: relative;
     font-size: clamp(0.65rem, 0.8vw, 1rem);
 }
 
 .navbar-button-active {
-    background-color: #88ECD1;
+    background-color: #21EDD1;
     position:absolute;
     top: 100%;
     width:100%;
@@ -115,11 +114,11 @@
 }
 
 .language-button-active {
-    color: #6B9E8B;
+    color: #266361;
 }
 
 .language-button-active::after {
-    background-color: #6B9E8B;
+    background-color: #266361;
     content: "";
     height: 4px;
     left: 0;
@@ -129,7 +128,7 @@
 }
 
 .language-divider {
-    color: #416361;
+    color: #266361;
 }
 
 @media (max-width: 700px) {

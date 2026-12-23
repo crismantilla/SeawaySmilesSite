@@ -23,7 +23,7 @@ time together is visiting the park.`,
         "image": yandrisPicture
     },
     {
-        "title": "SAMANTHA MÁRQUEZ",
+        "title": "SAMANTHA MÁRQUEZ - TREATMENT COORDINATOR",
         "description": `Has a degree in Biological Sciences. She
 enjoys bringing creativity and organization
 to the office while connecting with patients
@@ -50,7 +50,7 @@ de calidad juntas es visitar el parque.`,
         "image": yandrisPicture
     },
     {
-        "title": "SAMANTHA MÁRQUEZ",
+        "title": "SAMANTHA MÁRQUEZ - ",
         "description": `Cuenta con un título en Ciencias Biológicas.
 Disfruta aportando creatividad y organización
 a la oficina, a la vez que conecta con los pacientes
