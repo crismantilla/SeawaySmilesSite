@@ -1,5 +1,6 @@
 .slide1-logo {
   position: absolute;
+  z-index: 2;
   top: 5%;
   left: 75%;
   width: 20%;
@@ -51,10 +52,10 @@
   pointer-events: none;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
   .slide1-text-container {
-    margin: 1rem 0 3rem;
-    width: min(69%, calc(100vw - 2rem));
+    margin: 1rem 0 1.75rem;
+    width: min(65%, calc(100vw - 2rem));
     height: auto;
     overflow: visible;
     border-radius: 1.5rem;
@@ -67,6 +68,10 @@
 }
 
 @media (max-width: 400px) {
+  .slide1-text-container {
+    width: min(69%, calc(100vw - 2rem));
+  }
+
   .slide1-text {
     font-size: 11px;
   }

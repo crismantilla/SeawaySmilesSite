@@ -1,5 +1,6 @@
 .slide3-logo {
   position: absolute;
+  z-index: 2;
   top: 40%;
   left: 5%;
   width: 30%;

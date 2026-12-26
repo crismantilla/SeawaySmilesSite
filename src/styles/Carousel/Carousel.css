@@ -29,29 +29,53 @@
   width: 100%;
   max-width: 100%;
   height: auto;
+  object-position: center top;
 }
 
 .carousel-slide:first-child > .carousel-image {
   grid-area: 1 / 1;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 @media (max-width: 700px) {
   .carousel-slide {
-    min-height: clamp(18rem, 55vw, 25rem);
+    min-height: clamp(8rem, 40.625vw, 25rem);
+  }
+
+  .carousel-slide::before {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    content: "";
+    filter: blur(12px);
+    transform: scale(1.05);
+  }
+
+  .carousel-slide:first-child::before {
+    background: url("../../assets/seaturtle_beach.png") center / cover;
+  }
+
+  .carousel-slide:nth-child(2)::before {
+    background: url("../../assets/people/child.png") center / cover;
+  }
+
+  .carousel-slide:nth-child(3)::before {
+    background: url("../../assets/people/patient.png") center / cover;
   }
 
   .carousel-image {
     position: absolute;
     inset: 0;
+    z-index: 1;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
   }
 
   .carousel-slide:first-child > .carousel-image {
     position: relative;
+    z-index: 1;
     inset: auto;
   }
 }

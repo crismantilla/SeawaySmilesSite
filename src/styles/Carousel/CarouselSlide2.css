@@ -1,5 +1,6 @@
 .slide2-text {
   position: absolute;
+  z-index: 2;
   top: 5%;
   left: 55%;
   width: 40%;
