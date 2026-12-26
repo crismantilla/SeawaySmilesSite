@@ -8,10 +8,13 @@
 
 
 .slide1-text-container {
-  position: absolute;
-  top: 20%;
-  left: 10%;
-  width: min(32%, 30rem);
+  position: relative;
+  z-index: 1;
+  grid-area: 1 / 1;
+  align-self: center;
+  justify-self: start;
+  margin: 1rem 0 3rem 10%;
+  width: min(32%, 30rem, calc(100vw - 2rem));
   box-sizing: border-box;
   padding: clamp(0.75rem, 1.5vw, 1.5rem);
   border: 1px solid transparent;
@@ -50,11 +53,10 @@
 
 @media (max-width: 600px) {
   .slide1-text-container {
-    top: 5%;
-    left: 0;
-    width: 69%;
-    max-height: 86%;
-    overflow-y: auto;
+    margin: 1rem 0 3rem;
+    width: min(69%, calc(100vw - 2rem));
+    height: auto;
+    overflow: visible;
     border-radius: 1.5rem;
   }
 
