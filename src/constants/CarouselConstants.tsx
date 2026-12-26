@@ -4,7 +4,7 @@ smiles for generations to come. Our team brings clinical expertise, modern techn
 We provide comprehensive preventive, restorative, and general dental care built on thorough diagnosis, clear communication, and honest
 recommendations. It is our privilege to care for you and your family.`
 
-export const slide1ParagraphSpanish = `Bienvenidos a Seaway Smiles, donde la salud y la comodidad de su familia siempre son nuestra prioridad.
+export const slide1ParagraphSpanish = `Bienvenidos a Seaway Smiles, donde la salud y el bienestar de su familia siempre son nuestra prioridad.
 Al igual que la tortuga marina, símbolo de longevidad, paciencia y protección, nos comprometemos a cuidar las sonrisas
 de su familia por generaciones. Nuestro equipo ofrece experiencia clínica, tecnología moderna y un trato amable para
 pacientes de todas las edades. Brindamos atención dental preventiva, restauradora y general integral, basada en diagnósticos

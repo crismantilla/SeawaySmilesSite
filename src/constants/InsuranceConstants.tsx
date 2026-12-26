@@ -7,7 +7,7 @@ export const insurances = [
         Guardian, Humana, MetLife, Premier PPO,
         Principal, SunLife/DHA (TPA Only), United
         Concordia (Third Party Affiliation – Certain
-        Plans Only), UnitedHealthcare, and Zelis.`
+        Plans Only), United Healthcare, and Zelis.`
     },
     {
         title: "MEDICAID \rPLANS:",
@@ -18,7 +18,7 @@ export const insurances = [
         title: "MEDICARE \rPLANS:",
         description: `Aetna Direct (for a portion of Medicare
         patients only), Delta Dental, Humana,
-        UnitedHealthcare, and Zelis. Please note that
+        United Healthcare, and Zelis. Please note that
         Liberty is not accepted for Medicare plans.`
     }
 ]
@@ -32,7 +32,7 @@ export const insurancesSpanish = [
         Guardian, Humana, MetLife, Premier PPO,
         Principal, SunLife/DHA (solo TPA), United
         Concordia (afiliación con terceros; solo
-        ciertos planes), UnitedHealthcare y Zelis.`
+        ciertos planes), United Healthcare y Zelis.`
     },
     {
         title: "MEDICAID \rPLANES:",
@@ -41,7 +41,7 @@ export const insurancesSpanish = [
     },
     {
         title: "MEDICARE \rPLANES:",
-        description: `Aetna Direct (solo para una parte de los pacientes de Medicare), Delta Dental, Humana, UnitedHealthcare y Zelis.
+        description: `Aetna Direct (solo para una parte de los pacientes de Medicare), Delta Dental, Humana, United Healthcare y Zelis.
          Tenga en cuenta que Liberty no se acepta para los planes de Medicare.`
     }
 ]
