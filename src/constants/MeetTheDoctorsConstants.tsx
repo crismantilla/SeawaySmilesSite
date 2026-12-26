@@ -14,7 +14,7 @@ export const team = [
         "image": drMorelPicture
     },
     {
-        "title": "YANDRIS - DENTAL HYGIENIST",
+        "title": "YANDRIS RUEDAS - DENTAL HYGIENIST",
         "description": `Our wonderful hygienist, Yandris, enjoys
 attending church services and events and
 making special memories with her daughter.
@@ -41,7 +41,7 @@ export const teamSpanish = [
         "image": drMorelPicture
     },
     {
-        "title": "YANDRIS - HIGIENISTA DENTAL",
+        "title": "YANDRIS RUEDAS - HIGIENISTA DENTAL",
         "description": `Nuestra maravillosa higienista, Yandris, disfruta
 asistir a servicios y eventos en la iglesia,
 así como crear recuerdos especiales con su hija.
