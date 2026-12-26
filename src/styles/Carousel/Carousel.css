@@ -54,7 +54,7 @@
   }
 
   .carousel-slide:first-child::before {
-    background: url("../../assets/seaturtle_beach.png") center / cover;
+    display: none;
   }
 
   .carousel-slide:nth-child(2)::before {
@@ -74,10 +74,7 @@
   }
 
   .carousel-slide:first-child > .carousel-image {
-    position: relative;
-    z-index: 1;
-    inset: auto;
-    object-fit: contain;
+    object-fit: cover;
   }
 }
 
