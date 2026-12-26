@@ -2,21 +2,11 @@ import { services as services_english, servicesSpanish as services_spanish } fro
 import "../styles/Services.css"
 import { useLanguage } from "../LanguageContext"
 
-type Services = {
-  english: Service,
-  spanish: Service
-}
-
-const services = {
-  english: services_english,
-  spanish: services_spanish,
-}
-
 type Service = typeof services_english[number]
 
 export default function Services() {
   const { language } = useLanguage()
-  const localizedServices = language === "english" ? services.english : services.spanish
+  const localizedServices = language === "english" ? services_english : services_spanish
   const servicesRowOne = localizedServices.slice(0, 4)
   const servicesRowTwo = localizedServices.slice(4)
 
