@@ -1,6 +1,6 @@
 # Seaway Smiles Site
 
-Production website for Seaway Smiles, built with React, TypeScript, and Vite.
+Production website for Seaway Smiles. Currently hosted on Cloudflare via this Repo.
 
 ## Development
 
