@@ -2,6 +2,11 @@ import { services as services_english, servicesSpanish as services_spanish } fro
 import "../styles/Services.css"
 import { useLanguage } from "../LanguageContext"
 
+type Services = {
+  english: Service,
+  spanish: Service
+}
+
 const services = {
   english: services_english,
   spanish: services_spanish,
