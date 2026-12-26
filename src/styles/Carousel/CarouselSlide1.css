@@ -51,8 +51,8 @@
 @media (max-width: 600px) {
   .slide1-text-container {
     top: 5%;
-    left: 5%;
-    width: 64%;
+    left: 0;
+    width: 69%;
     max-height: 86%;
     overflow-y: auto;
     border-radius: 1.5rem;
